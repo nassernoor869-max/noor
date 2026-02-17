@@ -1,0 +1,40 @@
+{
+	"folders": [
+		{
+			"path": "../../course/DAY1"
+		},
+		{
+			"path": "../../course/day2"
+		},
+		{
+			"path": "../../course/Day3"
+		},
+		{
+			"path": "../../course/Day 4"
+		},
+		{
+			"path": "../../course/DAY 5"
+		},
+		{
+			"path": "../../course/DAY 6"
+		},
+		{
+			"path": "../../course/Day 7"
+		},
+		{
+			"path": "../../course/DAY 8"
+		},
+		{
+			"path": "../../course/DAY 9"
+		},
+		{
+			"path": "../../course/Day 10"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Day3"
+	}
+}
